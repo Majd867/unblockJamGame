@@ -1,0 +1,69 @@
+{
+  "rows": 5,
+  "cols": 7,
+  "shapes": [
+    {
+      "colors": 1,
+      "coordinates": [
+        [2, 1]
+      ]
+    },
+    {
+      "colors": 2,
+      "coordinates": [
+        [2, 2]
+      ]
+    },
+    {
+      "colors": 3,
+      "coordinates": [
+        [2, 3]
+      ]
+    },
+    {
+      "colors": 4,
+      "coordinates": [
+        [2, 4]
+      ]
+    },
+    {
+      "colors": 5,
+      "coordinates": [
+        [2, 5]
+      ]
+    }
+  ],
+  "blocks": [],
+  "exists": [
+    {
+      "color": 1,
+      "coordinates": [
+        [0, 1]
+      ]
+    },
+    {
+      "color": 2,
+      "coordinates": [
+        [0, 2]
+      ]
+    },
+    {
+      "color": 3,
+      "coordinates": [
+        [0, 3]
+      ]
+    },
+    {
+      "color": 4,
+      "coordinates": [
+        [0, 4]
+      ]
+    },
+    {
+      "color": 5,
+      "coordinates": [
+        [0, 5]
+      ]
+    }
+  ]
+}
